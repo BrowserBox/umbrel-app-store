@@ -1,6 +1,6 @@
 # DOSAYGO Apps (Umbrel Community App Store)
 
-This repository is an Umbrel Community App Store (`id: dosaygo`, `name: DOSAYGO Apps`) packaging **BrowserBox (BYOL)**, self-hosted remote browser isolation pinned to `ghcr.io/browserbox/browserbox:21.0.3@sha256:acec3eb50aa8e09db9cd4fa383010c75c1d92472be2ac6f1ef756223a589104e` (`linux/amd64` and `linux/arm64`).
+This repository is an Umbrel Community App Store (`id: dosaygo`, `name: DOSAYGO Apps`) packaging **BrowserBox (BYOL)**, self-hosted remote browser isolation pinned to `ghcr.io/browserbox/browserbox:21.1.0@sha256:92c6dd23370cb0a86d5d85eff79a548b9a8243859c4f09ffd1cce975ea9081e2` (`linux/amd64` and `linux/arm64`).
 
 ## License key required
 
