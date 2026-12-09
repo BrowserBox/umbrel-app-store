@@ -2,7 +2,7 @@ manifestVersion: 1
 id: dosaygo-browserbox
 category: networking
 name: BrowserBox (BYOL)
-version: "21.1.0"
+version: "21.1.1"
 tagline: Remote browser isolation you host yourself
 description: >-
   BrowserBox is commercial remote browser isolation software. This app runs the official image
