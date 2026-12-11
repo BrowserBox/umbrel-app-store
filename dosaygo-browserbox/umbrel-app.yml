@@ -17,7 +17,7 @@ developer: DOSAYGO
 website: https://browserbox.io/go/cat-umbrel?to=truenas
 dependencies: []
 repo: https://github.com/browserbox/BrowserBox
-support: https://browserbox.io/go/cat-umbrel?to=truenas
+support: https://github.com/BrowserBox/BrowserBox/issues
 port: 8888
 icon: https://raw.githubusercontent.com/BrowserBox/umbrel-app-store/main/dosaygo-browserbox/icon.png
 gallery: []
