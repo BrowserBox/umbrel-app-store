@@ -7,14 +7,14 @@ tagline: Remote browser isolation you host yourself
 description: >-
   BrowserBox is commercial remote browser isolation software. This app runs the official image
   and will not start without your own license key (bring your own license). Get a license or a
-  7-day evaluation at https://browserbox.io/go/cat-umbrel?to=truenas
+  7-day evaluation at https://browserbox.io/go/cat-umbrel?to=evaluate
 
 
   Before installing, create the file license.env in this app's data folder containing a single line
   LICENSE_KEY=your-key and set BBX_HOSTNAME in docker-compose.yml to a hostname you control.
   BrowserBox needs HTTPS: terminate TLS for ports 8886-8889 on your own reverse proxy.
 developer: DOSAYGO
-website: https://browserbox.io/go/cat-umbrel?to=truenas
+website: https://browserbox.io/go/cat-umbrel?to=evaluate
 dependencies: []
 repo: https://github.com/browserbox/BrowserBox
 support: https://github.com/BrowserBox/BrowserBox/issues
