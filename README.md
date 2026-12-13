@@ -1,10 +1,16 @@
 # DOSAYGO Apps (Umbrel Community App Store)
 
-**Installed on umbrelOS and need a key?** [**Get your product key**](https://browserbox.io/go/gh-umbrel-readme-key?to=truenas). The container checks `LICENSE_KEY` on boot and exits without one. Commercial is $119/seat/year. To try it first: $20/seat for 7 days with any email (refunded when you buy), or $5 for 14 days with a company domain.
-
 This repository is an Umbrel Community App Store (`id: dosaygo`, `name: DOSAYGO Apps`) packaging **BrowserBox (BYOL)**, self-hosted remote browser isolation pinned to `ghcr.io/browserbox/browserbox:21.1.2@sha256:b115f1dee7a9b3339f097deddafa562f801c8fc336df0c467aab0db7bab0f337` (`linux/amd64` and `linux/arm64`).
 
 ## License key required
+
+**Installed on umbrelOS and need a key?** [**Get your product key**](https://browserbox.io/go/gh-umbrel-readme-key?to=truenas). The container checks `LICENSE_KEY` on boot and exits without a valid key.
+
+Commercial licenses are $119/seat/year (one seat = one concurrent session). To evaluate BrowserBox first on `browserbox.io/evaluate`:
+
+- **Free 14-day organization evaluation:** apply with a work email on a validated organization domain (reviewed, up to 2 concurrent sessions, no payment details).
+- **$5 14-day instant company-domain evaluation:** 2 concurrent sessions for eligible company domains, with a single-use $5 promo code toward a commercial license.
+- **$20/seat 7-day paid evaluation:** works with any email address; refunded after a commercial license payment clears (otherwise all sales are final).
 
 ## Add this store to umbrelOS
 
