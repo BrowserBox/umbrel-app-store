@@ -6,11 +6,11 @@ This repository is an Umbrel Community App Store (`id: dosaygo`, `name: DOSAYGO 
 
 **Installed on umbrelOS and need a key?** [**Get your product key**](https://browserbox.io/go/gh-umbrel-readme-key?to=truenas). The container checks `LICENSE_KEY` on boot and exits without a valid key.
 
-Commercial licenses are $119/seat/year (one seat = one concurrent session). To evaluate BrowserBox first on `browserbox.io/evaluate`:
+Commercial licenses are $149/seat/year (one seat = one concurrent session). To evaluate BrowserBox first on `browserbox.io/evaluate`:
 
 - **Free 14-day organization evaluation:** apply with a work email on a validated organization domain (reviewed, up to 2 concurrent sessions, no payment details).
 - **$5 14-day instant company-domain evaluation:** 2 concurrent sessions for eligible company domains, with a single-use $5 promo code toward a commercial license.
-- **$20/seat 7-day paid evaluation:** works with any email address; refunded after a commercial license payment clears (otherwise all sales are final).
+- **$29/seat 7-day paid evaluation:** works with any email address; refunded after a commercial license payment clears (otherwise all sales are final).
 
 ## Add this store to umbrelOS
 
