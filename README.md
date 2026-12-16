@@ -21,10 +21,10 @@ Commercial licenses are $149/seat/year (one seat = one concurrent session). To e
 
 ## Configuration and known limits
 
-- **License file:** Create `${APP_DATA_DIR}/license.env` containing `LICENSE_KEY=your-license-key` before starting the app. Do not hardcode your key inside `docker-compose.yml`.
-- **Hostname:** Set `BBX_HOSTNAME` in `dosaygo-browserbox/docker-compose.yml` to a hostname you control.
-- **HTTPS reverse proxy:** The compose manifest sets `BBX_TLS_MODE=external` and exposes ports `8886-8889` (`8888` via `app_proxy`). Terminate TLS for ports `8886-8889` on your reverse proxy.
-- **Testing status:** YAML manifests, `docker compose config -q`, and the multi-arch OCI manifest digest (`linux/amd64`, `linux/arm64`) have been verified. Live installation on an umbrelOS host has not yet been tested.
+- **Settings:** After installing, open the app's settings in umbrelOS, fill in both fields together, and save. `LICENSE_KEY` is your BrowserBox license key. `LOGIN_TOKEN` is 32 to 128 characters from `0-9` and `a-f`; keep it private, because it is your password. Your key stays on your own Umbrel.
+- **Open it:** Go to `https://umbrel.local:8888/login?token=` followed by your `LOGIN_TOKEN`. Use your own device name if it is not `umbrel.local`. You do not need to edit `docker-compose.yml`.
+- **HTTPS:** umbrelOS 2.0 serves the app over HTTPS, so you do not need your own reverse proxy. Use `https`, not `http`: BrowserBox does not show a page over plain HTTP. Your browser may warn about umbrelOS's own certificate the first time.
+- **Testing status:** Installed from this repository on umbrelOS (amd64) on 16 December 2026, with a web page open in BrowserBox over HTTPS. Not yet tested: arm64 devices, audio, document viewing and DevTools.
 
 ## Store license
 
