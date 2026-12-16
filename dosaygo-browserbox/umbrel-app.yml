@@ -1,8 +1,17 @@
-manifestVersion: 1
+manifestVersion: "2.0"
 id: dosaygo-browserbox
 category: networking
+environment:
+  - name: LICENSE_KEY
+    services:
+      - browserbox
+    note: Paste your BrowserBox licence key here.
+  - name: LOGIN_TOKEN
+    services:
+      - browserbox
+    note: Choose 32 to 128 hex characters (0-9, a-f). Your login link is then https://umbrel.local:8888/login?token= followed by them.
 name: BrowserBox (BYOL)
-version: "21.1.2"
+version: "21.1.2-patch.1"
 tagline: Remote browser isolation you host yourself
 description: >-
   BrowserBox is commercial remote browser isolation software. This app runs the official image
@@ -10,9 +19,16 @@ description: >-
   7-day evaluation at https://browserbox.io/go/cat-umbrel?to=evaluate
 
 
-  Before installing, create the file license.env in this app's data folder containing a single line
-  LICENSE_KEY=your-key and set BBX_HOSTNAME in docker-compose.yml to a hostname you control.
-  BrowserBox needs HTTPS: terminate TLS for ports 8886-8889 on your own reverse proxy.
+  After installing, open the app's settings in umbrelOS and fill in two fields, then save:
+
+
+  1. LICENSE_KEY: paste your BrowserBox license key.
+
+
+  2. LOGIN_TOKEN: type 32 to 128 characters from 0-9 and a-f. Keep it private; it is your password.
+
+
+  Then open https://umbrel.local:8888/login?token= followed by your LOGIN_TOKEN (use your own device name or IP if you do not use umbrel.local). Use https, not http. Your browser may warn about umbrelOS's own certificate the first time. Your key is stored on your own Umbrel and is not part of this store.
 developer: DOSAYGO
 website: https://browserbox.io/go/cat-umbrel?to=evaluate
 dependencies: []
@@ -22,8 +38,9 @@ port: 8888
 icon: https://raw.githubusercontent.com/BrowserBox/umbrel-app-store/main/dosaygo-browserbox/icon.png
 gallery: []
 path: ""
+requiresHttps: true
 defaultUsername: ""
 defaultPassword: ""
-releaseNotes: ""
+releaseNotes: "Opens over HTTPS and takes your licence key in the app settings."
 submitter: DOSAYGO
 submission: https://github.com/BrowserBox/umbrel-app-store

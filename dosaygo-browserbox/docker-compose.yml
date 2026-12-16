@@ -17,11 +17,9 @@ services:
     security_opt:
       - seccomp=${APP_DATA_DIR}/data/chrome-seccomp.json
     stop_grace_period: 5m
-    env_file:
-      - ${APP_DATA_DIR}/license.env
     environment:
       BBX_TEST_AGREEMENT: "true"
-      BBX_HOSTNAME: browser.example.com
+      BBX_HOSTNAME: ${DEVICE_DOMAIN_NAME}
       BBX_TLS_MODE: external
     ports:
       - 8886:8886
