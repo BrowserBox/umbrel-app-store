@@ -1,6 +1,6 @@
 # DOSAYGO Apps (Umbrel Community App Store)
 
-This repository is an Umbrel Community App Store (`id: dosaygo`, `name: DOSAYGO Apps`) packaging **BrowserBox (BYOL)**, self-hosted remote browser isolation pinned to `ghcr.io/browserbox/browserbox:21.1.2@sha256:b115f1dee7a9b3339f097deddafa562f801c8fc336df0c467aab0db7bab0f337` (`linux/amd64` and `linux/arm64`).
+This repository is an Umbrel Community App Store (`id: dosaygo`, `name: DOSAYGO Apps`) packaging **BrowserBox (BYOL)**, self-hosted remote browser isolation pinned to `ghcr.io/browserbox/browserbox:21.1.5@sha256:1f6043a91ba457a3c8ba5974dc957beaddedcf59a0e3fed8c6f9967a6b4017dd` (`linux/amd64` and `linux/arm64`).
 
 ## License key required
 
@@ -24,7 +24,7 @@ Commercial licenses are $149/seat/year (one seat = one concurrent session). To e
 - **Settings:** After installing, open the app's settings in umbrelOS, fill in both fields together, and save. `LICENSE_KEY` is your BrowserBox license key. `LOGIN_TOKEN` is 32 to 128 characters from `0-9` and `a-f`; keep it private, because it is your password. Your key stays on your own Umbrel.
 - **Open it:** Go to `https://umbrel.local:8888/login?token=` followed by your `LOGIN_TOKEN`. Use your own device name if it is not `umbrel.local`. You do not need to edit `docker-compose.yml`.
 - **HTTPS:** umbrelOS 2.0 serves the app over HTTPS, so you do not need your own reverse proxy. Use `https`, not `http`: BrowserBox does not show a page over plain HTTP. Your browser may warn about umbrelOS's own certificate the first time.
-- **Testing status:** Installed from this repository on umbrelOS (amd64) on 16 December 2026, with a web page open in BrowserBox over HTTPS. Not yet tested: arm64 devices, audio, document viewing and DevTools.
+- **Testing status:** On 17 December 2026, on umbrelOS (amd64) in a virtual machine, an app installed clean from this repository at version 21.1.5 showed a web page in BrowserBox over HTTPS, and showed one again after a restart through Umbrel. An existing install updated from 21.1.2-patch.1 to 21.1.5 kept its settings and showed a page. Not tested: arm64 devices, audio, document viewing and DevTools.
 
 ## Store license
 
