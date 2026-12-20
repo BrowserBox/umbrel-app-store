@@ -11,7 +11,7 @@ environment:
       - browserbox
     note: Choose 32 to 128 hex characters (0-9, a-f). Your login link is then https://umbrel.local:8888/login?token= followed by them.
 name: BrowserBox (BYOL)
-version: "21.1.5"
+version: "21.1.9"
 tagline: Remote browser isolation you host yourself
 description: >-
   BrowserBox is commercial remote browser isolation software. This app runs the official image
@@ -41,6 +41,6 @@ path: ""
 requiresHttps: true
 defaultUsername: ""
 defaultPassword: ""
-releaseNotes: "BrowserBox is now 21.1.5; your settings and the HTTPS link stay as they were."
+releaseNotes: "Update BrowserBox to 21.1.9 (required before 2026-12-25 07:52:13 UTC; older versions stop starting sessions after that deadline). Your settings and HTTPS link stay as they were."
 submitter: DOSAYGO
 submission: https://github.com/BrowserBox/umbrel-app-store
