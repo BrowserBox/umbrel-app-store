@@ -41,6 +41,6 @@ path: ""
 requiresHttps: true
 defaultUsername: ""
 defaultPassword: ""
-releaseNotes: "BrowserBox 21.2.1: audio now works when BrowserBox runs on a custom domain. Versions below 21.1.9 stop on 2026-12-25 07:52:13 UTC. Your settings and HTTPS link stay as they were."
+releaseNotes: "BrowserBox 21.2.1: typing in a text field stays in order, and punctuation typed in the legacy-browser client arrives as typed. Versions below 21.1.9 stop on 2026-12-25 07:52:13 UTC. Your settings and HTTPS link stay as they were."
 submitter: DOSAYGO
 submission: https://github.com/BrowserBox/umbrel-app-store
